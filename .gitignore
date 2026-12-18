@@ -1,0 +1,13 @@
+# Local environment overrides & secrets
+*.local.env
+*secret*.yaml
+.env
+
+# Temporary renders, dry-runs, and logs
+/tmp/
+*.log
+*.tar.gz
+*.zip
+.DS_Store
+__pycache__/
+*.pyc
